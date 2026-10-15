@@ -286,14 +286,14 @@ plate/.style={
     \ifx\tempa\empty%
         \hspace{\golden}%
     \else%
-        \begin{minipage}[t]{\golden}%
+        \begin{minipage}{\golden}%
             \pictureshift
 
             #1%
         \end{minipage}%
     \fi%
     % Crucial: Ensure no space is added here so columns stay side-by-side
-    \begin{minipage}[t]{\togolden}%
+    \begin{minipage}{\togolden}%
         \pictureshift
 
         #2%
